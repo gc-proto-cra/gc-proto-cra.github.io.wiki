@@ -28,5 +28,3 @@ Using font awesome and black icons on the socials instead of the default Canada.
 
 Darkened the existing most-requested band colour to make the banding more apparent.
 
-## Guidance and Usage
-
