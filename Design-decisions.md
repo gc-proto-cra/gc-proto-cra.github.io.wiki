@@ -13,7 +13,7 @@ Remove the latest update box and provide a link to that content. This is also se
 
 Reduce banner blindness by eliminating side panels and boxed content.
 
-Banding is used to break up the content and make it easier to visually scan content.
+Banding is used to break up the content and make it easier to visually scan content. You can build a hierarchy very quickly using banding.
 
 Remove the blue alert box but keep that content at the top of the page as it's the primary content. Remove the content from the box as that actually performs poorly in testing and some users skip that content. 
 
